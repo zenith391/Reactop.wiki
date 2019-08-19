@@ -1,0 +1,1 @@
+Tanks are the main storage of Reactop. It can contain Normal/Useless Milidium, Hoterium and Liquid Hoterium. It can only hold one type of element at a time (so you can't mix Milidium with Hoterium).
