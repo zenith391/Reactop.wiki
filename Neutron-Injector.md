@@ -1,0 +1,1 @@
+The neutron injector will receive neutrons from an insulated neutron cable. It will inject them inside a Tank of Milidium or Liquid Hoterium. The maximum range between the tank and the Neutron Injector is 10 blocks. Passing in front of a Neutron Injector will give you a Radioactivity effect for 2 minutes.
